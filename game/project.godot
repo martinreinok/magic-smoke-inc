@@ -1,0 +1,46 @@
+; Engine configuration file.
+; Magic Smoke Inc. — clean 2D idle tycoon. Portrait-first; scales to desktop.
+
+config_version=5
+
+[application]
+
+config/name="Magic Smoke Inc."
+config/description="From a smoking garage bench to an electronics empire."
+config/version="0.2.1"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+boot_splash/bg_color=Color(0.07, 0.08, 0.11, 1)
+boot_splash/show_image=false
+run/low_processor_mode=true
+
+[autoload]
+
+GameData="*res://scripts/game_data.gd"
+Economy="*res://scripts/economy.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=540
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[gui]
+
+common/drop_mouse_on_gui_input_disabled=true
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.07, 0.08, 0.11, 1)

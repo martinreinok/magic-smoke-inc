@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy - EpochPro</title>
+<meta name="description" content="How EpochPro handles data: your game stays in your browser; anonymous stats are shared only if you agree.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://epochpro.org/privacy.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+body{margin:0;background:#0f1118;color:#eef1f7;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 24px 64px}a{color:#f0b44c}h1{font-size:34px;margin:24px 0 8px}h2{font-size:21px;margin:32px 0 8px}
+.mut{color:#9aa1b5}code{background:#1e2230;border:1px solid #323850;border-radius:6px;padding:1px 6px;font-size:14px}
+.brand{font-weight:800;font-size:20px;color:#eef1f7;text-decoration:none}.brand b{color:#f0b44c}
+</style>
+</head>
+<body><div class="wrap">
+<a class="brand" href="/">Epoch<b>Pro</b></a>
+<h1>Privacy</h1>
+<p class="mut">Last updated 4 December 2026</p>
+
+<h2>The short version</h2>
+<p>Your game is saved only in your own browser. We never see your saves. If you agree, your company appears on the public leaderboard and the game shares a few anonymous milestones so we can see how people play. You can say no, or switch it off at any time.</p>
+
+<h2>Your game and saves</h2>
+<p>EpochPro runs entirely in your browser. Your progress is kept in your browser’s local storage on your own device. Files you save with the 💾 button go to your own computer. None of this is sent anywhere.</p>
+
+<h2>Leaderboard and gameplay stats (only if you agree)</h2>
+<p>The first time you play, the game asks whether you want to share anonymous stats. If you choose <b>Join &amp; share stats</b>, two things happen.</p>
+<p><b>Leaderboard.</b> Every few minutes while you play, the game sends your company name, net worth, game day and game version, together with a random ID and secret key that belong to that save (they are made in your browser, are stored in the save, and are not linked to you or your device). Anyone can see the company name, net worth and day on the leaderboard. Pick a company name that is not your real name if you prefer. When you switch stats off, the game asks the server to delete your entry. To stop one network from flooding the board, the server keeps a count of new entries per network per day, stored only as a salted hash that is deleted after a day; it does not store IP addresses.</p>
+<p><b>Milestones.</b> The game also sends short milestone counts, for example:</p>
+<ul>
+<li>the game was opened, and which version</li>
+<li>a day was reached (day 7, 30, 100 …)</li>
+<li>a company was founded, a rival bought, a CEO or planning office hired</li>
+<li>an item was learned, an investor offer was taken or declined</li>
+<li>a game ended in bankruptcy, or a new game was started</li>
+</ul>
+<p>Each milestone is a single page-view-style count with your screen size. Milestones do not contain your save, your money, your company name, an account, or any ID that follows you. No cookies are set. Your choice is remembered in your browser (<code>ep_tele</code>). Use the <b>📊 Stats</b> button at the bottom of the game screen to switch it on or off.</p>
+
+<h2>Visits to this website</h2>
+<p>Visits to the game page are counted without cookies, whether or not you share gameplay stats, to see how many people come by and from where (the page that linked here). No personal data is stored.</p>
+
+<h2>Who processes the data</h2>
+<p>Counts are handled by <a href="https://www.goatcounter.com" rel="noopener">GoatCounter</a>, a privacy-friendly, open-source analytics service that does not use cookies and does not store IP addresses. Only totals are shown to us, such as “120 players founded Chips this week”. The leaderboard runs on <a href="https://www.cloudflare.com" rel="noopener">Cloudflare</a> (Workers and D1 database), the same provider that hosts this website.</p>
+
+<h2>Hosting</h2>
+<p>The website is served as static files by our hosting provider, which may keep standard server logs (such as IP address and time of request) for security for a short time.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:privacy@epochpro.org">privacy@epochpro.org</a></p>
+
+<p style="margin-top:40px"><a href="/">← Back to EpochPro</a></p>
+</div></body></html>

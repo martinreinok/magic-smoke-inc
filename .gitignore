@@ -1,0 +1,29 @@
+__pycache__/
+.godot/
+*.pyc
+
+# ---- Generated: rebuild with the commands in README.md ----
+# Godot exports (Godot export presets in game/export_presets.cfg)
+/builds/
+# python sim/simulate.py --all
+/sim_output/
+# python sim/export_json.py  (from MagicSmoke_GameData.xlsx)
+/data/
+/game/data/*
+!/game/data/.gitkeep
+# python sim/make_parity.py
+/game/tests/parity_expected.json
+# godot ... -s res://tests/screenshots.gd / art_gallery.gd / proto_layouts.gd
+/docs/screenshots/
+/docs/art/
+# Zipped copies of release/files/ and docs/leaderboard/
+*.zip
+
+# ---- Kept locally only: history and design iterations ----
+# v1 game, its builds and the incoming v2 tarballs (superseded by the tree)
+/archive_v1/
+# EpochPro web prototype iterations; the shipped version is release/files/index.html
+/docs/MagicSmoke_v3_game_prototype*.html
+/docs/EpochPro_v1.0.html
+/docs/MagicSmoke_research_puzzles*.html
+/docs/*.drawio
